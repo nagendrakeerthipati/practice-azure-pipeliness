@@ -1,0 +1,16 @@
+trigger:
+- main
+
+pool:
+  name: Default
+  demands:
+  - agent.name -equals practice
+
+steps:
+- script: |
+    echo "Pipeline started"
+    pwd
+    ls -la
+    whoami
+    hostname
+  displayName: "Check Workspace"
