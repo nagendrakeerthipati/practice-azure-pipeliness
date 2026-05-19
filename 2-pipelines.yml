@@ -1,0 +1,15 @@
+trigger:
+- main
+
+pool:
+  name: Default
+  demands:
+  - agent.name -equals practice
+
+steps:
+- script: | # pipe sysmbol is used to write multi-line script
+    echo "My first self-hosted pipeline"
+    hostname
+    whoami
+    pwd
+    
